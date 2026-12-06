@@ -121,7 +121,7 @@ const Footer: React.FC = () => {
       {/* Bottom Bar */}
       <div className="py-6 px-4 border-t border-white/20 text-center text-sm text-gray-400">
         <p>
-          &copy; {currentYear} Copper State JWV Post 619. A project of{' '}
+          &copy; {currentYear} Copper State JWV Post 619. Supported by{' '}
           <a
             href="https://freeforcharity.org"
             target="_blank"
