@@ -3,6 +3,7 @@ import type { ReactNode } from 'react'
 import Script from 'next/script'
 import Link from 'next/link'
 import { RevealInit } from '@/components/reveal-init'
+import { cormorantGaramond, outfit } from '@/lib/fonts'
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || ''
 
@@ -35,14 +36,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${outfit.variable} ${cormorantGaramond.variable}`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
         <link rel="icon" href={`${basePath}/assets/images/jwv-emblem.jpg`} />
         <link rel="stylesheet" href={`${basePath}/assets/css/styles.css`} />
       </head>
