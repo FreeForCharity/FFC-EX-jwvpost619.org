@@ -9,37 +9,39 @@
 // License in src/fonts/<family>/LICENSE. A family with a variable build loads
 // ONE `<family>-<subset>-wght-<style>.woff2` covering a weight range (the same
 // single file the Google loader served); the others load one file per weight.
-// Export names, CSS variable names, weights and preload settings are the same
-// as the Google version, so no page or style edits are needed.
+// These two families were loaded at runtime from a fonts.googleapis.com
+// <link> in src/app/layout.tsx. Each declares its literal font-family, so
+// public/assets/css/styles.css keeps working unchanged. (The module used to
+// define Open Sans and EB Garamond, which nothing imported.)
 //
 // next/font/local requires literal options at module scope, which is why each
 // family is spelled out rather than built by a helper.
 import localFont from 'next/font/local'
 
-export const openSans = localFont({
+// Outfit: body text (styles.css: font-family Outfit).
+export const outfit = localFont({
   src: [
-    {
-      path: '../fonts/open-sans/open-sans-latin-wght-normal.woff2',
-      weight: '300 800',
-      style: 'normal',
-    },
+    { path: '../fonts/outfit/outfit-latin-wght-normal.woff2', weight: '100 900', style: 'normal' },
   ],
   display: 'swap',
-  variable: '--font-open-sans',
+  variable: '--font-outfit',
+  declarations: [{ prop: 'font-family', value: 'Outfit' }],
   fallback: ['Helvetica Neue', 'Arial', 'sans-serif'],
   adjustFontFallback: 'Arial',
 })
 
-export const ebGaramond = localFont({
+// Cormorant Garamond: headings (styles.css: font-family Cormorant Garamond).
+export const cormorantGaramond = localFont({
   src: [
     {
-      path: '../fonts/eb-garamond/eb-garamond-latin-wght-normal.woff2',
-      weight: '400 800',
+      path: '../fonts/cormorant-garamond/cormorant-garamond-latin-wght-normal.woff2',
+      weight: '300 700',
       style: 'normal',
     },
   ],
   display: 'swap',
-  variable: '--font-eb-garamond',
+  variable: '--font-cormorant-garamond',
+  declarations: [{ prop: 'font-family', value: 'Cormorant Garamond' }],
   fallback: ['Georgia', 'Times New Roman', 'serif'],
   adjustFontFallback: 'Times New Roman',
 })

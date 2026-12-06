@@ -34,18 +34,18 @@ type Expected = {
 // Every family the site used with next/font/google, with the CSS variable,
 // subset and weights/styles it asked Google for.
 const EXPECTED: Record<string, Expected> = {
-  openSans: {
-    variable: '--font-open-sans',
-    subset: 'latin',
-    weights: {
-      normal: ['400', '500', '600', '700', '800'],
-    },
-  },
-  ebGaramond: {
-    variable: '--font-eb-garamond',
+  outfit: {
+    variable: '--font-outfit',
     subset: 'latin',
     weights: {
       normal: ['400', '500', '600', '700'],
+    },
+  },
+  cormorantGaramond: {
+    variable: '--font-cormorant-garamond',
+    subset: 'latin',
+    weights: {
+      normal: ['500', '600', '700'],
     },
   },
 }
