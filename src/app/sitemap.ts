@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next'
 export const dynamic = 'force-static'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://freeforcharity.github.io/FFC-EX-jwvpost619.org'
+  const baseUrl = 'https://jwvpost619.org'
   const now = new Date()
   return [
     {

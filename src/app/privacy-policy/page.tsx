@@ -27,10 +27,10 @@ export default function PrivacyPolicy() {
             </li>
           </ol>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            At JWV Post 619, accessible from https://freeforcharity.github.io/FFC-EX-jwvpost619.org,
-            your privacy is one of our primary concerns. This Privacy Policy document contains types
-            of information we collect and record, and how we use it. By using our website, you
-            hereby consent to our Privacy Policy and agree to its terms.
+            At JWV Post 619, accessible from https://jwvpost619.org, your privacy is one of our
+            primary concerns. This Privacy Policy document contains types of information we collect
+            and record, and how we use it. By using our website, you hereby consent to our Privacy
+            Policy and agree to its terms.
           </p>
 
           {/* Section 2 */}
@@ -42,7 +42,7 @@ export default function PrivacyPolicy() {
             </li>
           </ol>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            Our website address is: https://freeforcharity.github.io/FFC-EX-jwvpost619.org
+            Our website address is: https://jwvpost619.org
           </p>
 
           {/* Section 3 */}

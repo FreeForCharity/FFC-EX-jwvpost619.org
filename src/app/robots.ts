@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next'
 export const dynamic = 'force-static'
 
 export default function robots(): MetadataRoute.Robots {
-  const base = 'https://freeforcharity.github.io/FFC-EX-jwvpost619.org'
+  const base = 'https://jwvpost619.org'
   return {
     rules: {
       userAgent: '*',
