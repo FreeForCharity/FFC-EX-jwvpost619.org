@@ -139,6 +139,25 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <span>
                 &copy; {new Date().getFullYear()} Jewish War Veterans Post 619, Sun Lakes, Arizona
               </span>
+              <span>
+                Supported by{' '}
+                <a
+                  href="https://freeforcharity.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: 'inherit', textDecoration: 'underline' }}
+                >
+                  Free For Charity
+                </a>
+                {' | '}
+                <a
+                  href="https://github.com/FreeForCharity/FFC-EX-jwvpost619.org#manage-this-site"
+                  rel="noopener"
+                  style={{ color: 'inherit', textDecoration: 'underline' }}
+                >
+                  Manage this site
+                </a>
+              </span>
             </div>
           </footer>
         </div>
