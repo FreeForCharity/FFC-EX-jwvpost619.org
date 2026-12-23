@@ -30,10 +30,9 @@ export default function TermsOfService() {
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             Welcome to JWV Post 619! These Terms of Service (“Terms”) govern your access to and use
-            of our website, services, and platforms (collectively, “Services”), provided by Free For
-            Charity (“we,” “us,” or “our”). By accessing or using our Services, you agree to be
-            bound by these Terms. If you do not agree to these Terms, please do not use our
-            Services.
+            of our website, services, and platforms (collectively, “Services”), provided by JWV Post
+            619 (“we,” “us,” or “our”). By accessing or using our Services, you agree to be bound by
+            these Terms. If you do not agree to these Terms, please do not use our Services.
           </p>
 
           {/* Eligibility */}
@@ -150,10 +149,9 @@ export default function TermsOfService() {
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             Our Services are provided on an “as is” and “as available” basis. JWV Post 619 makes no
             representations or warranties of any kind, express or implied, regarding the use or the
-            results of our Services in terms of accuracy, reliability, or otherwise. Free For
-            Charity disclaims all warranties, express or implied, including, but not limited to,
-            implied warranties of merchantability, fitness for a particular purpose, and
-            non-infringement.
+            results of our Services in terms of accuracy, reliability, or otherwise. JWV Post 619
+            disclaims all warranties, express or implied, including, but not limited to, implied
+            warranties of merchantability, fitness for a particular purpose, and non-infringement.
           </p>
 
           {/* Limitation of Liability */}
@@ -200,8 +198,7 @@ export default function TermsOfService() {
           </h1>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             These Terms shall be governed by and construed in accordance with the laws of the United
-            States and the State of North Carolina, without regard to its conflict of law
-            principles.
+            States and the State of Arizona, without regard to its conflict of law principles.
           </p>
 
           {/* Changes to Terms */}
@@ -231,7 +228,7 @@ export default function TermsOfService() {
             If you have any questions about these Terms, please contact us at:
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            JWV Post 619
+            JWV Post 619, care of Free For Charity, which provides this website
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             Email:{' '}
